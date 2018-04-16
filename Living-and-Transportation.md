@@ -11,10 +11,10 @@ Room assignment and roommate(s) information will be e-mailed to students’ Univ
 
 For more information regarding housing please contact the Office of Residence Life at residencelife@fairfield.edu.
 
-Meal Plans - opens to dining page
+* Meal Plans - opens to dining page
 
-Stag Bus:
+* Stag Bus:
 The StagBus is a free service offered to Fairfield University students to travel into the downtown Fairfield area and other nearby locations.  ("View Route Information" opens to https://www.fairfield.edu/media/fairfielduniversitywebsite/documents/student/sl_bus_sched.pdf)
 
-Campus Map: 
+* Campus Map: 
 It is important to familiarize yourself with the entire Fairfield University campus.  (opens to https://www.fairfield.edu/directions/campusmap/)
