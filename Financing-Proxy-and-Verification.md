@@ -9,3 +9,7 @@ For students transfering money, incoming wire transfers must be limited to the c
 Students often rely on the support of parents and others to assist them with financing their education at Fairfield University. In order to ensure that financial aid and billing information is discussed with approved persons per FERPA regulations, students will need to give permission to the Financial Aid and Bursar Offices to speak with designated persons. This permission is granted through the Proxy Access process.  
 button to "Additional Proxy Setup Instructions & Information" - 
 https://www.fairfield.edu/media/fairfielduniversitywebsite/documents/admission/7194_admis_ug_financial-aid_my-fairfield-proxy-access_04242017.pdf 
+
+* Verification Documents:
+
+Students should contact the Office of Financial Aid at finaid@fairfield.edu to verify that their financial aid file is complete. 
